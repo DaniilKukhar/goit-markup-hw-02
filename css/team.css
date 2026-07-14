@@ -1,0 +1,42 @@
+.team {
+  background-color: #f4f4fd;
+}
+
+.team-title {
+  margin-bottom: 24px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+  text-transform: capitalize;
+  color: #2e2f42;
+}
+
+.team-item {
+  margin-bottom: 24px;
+  margin-left: 16px;
+  background-color: #ffffff;
+}
+
+.team-content {
+  padding-top: 24px;
+}
+
+.team-subtitle {
+  margin-bottom: 16px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
+}
+
+.team-text {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #434455;
+}
