@@ -1,9 +1,4 @@
-.features {
-  padding: 16px 0px;
-}
-
 .features-title {
-  margin-bottom: 16px;
   font-weight: 700;
   font-size: 32px;
   line-height: 1.11;
@@ -11,13 +6,7 @@
   color: #2e2f42;
 }
 
-.features-item {
-  margin-bottom: 24px;
-  padding-left: 48px;
-}
-
 .features-subtitle {
-  margin-bottom: 16px;
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
